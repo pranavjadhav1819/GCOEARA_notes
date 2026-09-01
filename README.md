@@ -184,7 +184,7 @@ Then go to **Storage** → Create a **Public Bucket** named `notes-files`.
 npm run dev
 ```
 
-Open [http://localhost:5000](http://localhost:5000) 🎉
+Open [http://localhost:5000]((https://gcoeara-notes.onrender.com)) 🎉
 
 ---
 
