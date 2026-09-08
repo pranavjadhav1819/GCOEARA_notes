@@ -10,10 +10,19 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  
+  <!-- Navigation (injected by nav.js) -->
   <div id="site-nav"></div>
+  
+<!-- Hero Section with animated blobs -->
   <section class="catalog-hero">
+    <!-- Decorative floating blobs -->
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+    
     <div class="container">
-      <h1>Find your notes.</h1>
+      <h1>Find your <span class="highlight">notes.</span></h1>
       <p>Notes, PYQs and important questions shared by GCOEARA students — sorted by year and branch so you spend less time searching and more time studying.</p>
       <div class="drawer">
         <div class="drawer__label">Drawer — filter by year</div>
@@ -28,13 +37,17 @@
       </div>
     </div>
   </section>
+  <!-- Main Content -->
   <main class="container">
     <div class="results-bar">
       <span class="results-count" id="results-count">Loading…</span>
     </div>
-    <div class="notes-grid" id="notes-grid"></div>
+    <div class="notes-grid" id="notes-grid">
+      <!-- Cards injected by home.js -->
+    </div>
     <div class="pagination" id="pagination"></div>
   </main>
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       Built by Pranav Jadhav, for students — Government College of Engineering and Research, Awasari Kh., Pune (SPPU)
